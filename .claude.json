@@ -1,0 +1,85 @@
+{
+  "cachedGrowthBookFeatures": {
+    "tengu_mcp_tool_search": true,
+    "tengu_scratch": false,
+    "tengu_disable_bypass_permissions_mode": false,
+    "tengu_1p_event_batch_config": {
+      "scheduledDelayMillis": 5000,
+      "maxExportBatchSize": 200,
+      "maxQueueSize": 8192
+    },
+    "tengu_claudeai_mcp_connectors": true,
+    "tengu_event_sampling_config": {},
+    "tengu_log_segment_events": false,
+    "tengu_log_datadog_events": true,
+    "tengu_marble_anvil": true,
+    "tengu_tool_pear": false,
+    "tengu_scarf_coffee": false,
+    "tengu_keybinding_customization_release": true,
+    "tengu_c4w_usage_limit_notifications_enabled": true,
+    "tengu_thinkback": false,
+    "tengu_oboe": true,
+    "tengu_chomp_inflection": true,
+    "tengu_copper_lantern": true,
+    "tengu_marble_kite": false,
+    "tengu_plan_mode_interview_phase": false,
+    "tengu_tst_names_in_messages": false,
+    "tengu_pid_based_version_locking": true,
+    "tengu_marble_lantern_disabled": false,
+    "tengu_vscode_review_upsell": false,
+    "tengu_vscode_onboarding": false,
+    "tengu_quiet_fern": true,
+    "tengu_vinteuil_phrase": true,
+    "tengu_coral_fern": false,
+    "tengu_system_prompt_global_cache": true,
+    "enhanced_telemetry_beta": false,
+    "tengu_cache_plum_violet": true,
+    "tengu_streaming_tool_execution2": true,
+    "tengu_tool_search_unsupported_models": [
+      "haiku"
+    ],
+    "tengu_attribution_header": true,
+    "tengu_workout2": true,
+    "tengu_file_write_optimization": false,
+    "tengu_copper_lantern_config": {
+      "meridian": "2026-02-05T07:59:00Z"
+    },
+    "tengu_penguins_enabled": true,
+    "tengu_penguins_off": null,
+    "tengu_cork_m4q": true
+  },
+  "firstStartTime": "2026-02-06T08:00:59.057Z",
+  "userID": "e655983a5986dfc5d018684ecf7ef6b11b07f18e505838f629cf205670e11346",
+  "sonnet45MigrationComplete": true,
+  "opus45MigrationComplete": true,
+  "opusProMigrationComplete": true,
+  "thinkingMigrationComplete": true,
+  "oauthAccount": {
+    "accountUuid": "3a8bc0d0-a766-46ef-8fd0-810ff02584f0",
+    "emailAddress": "vs.mathcanvas@gmail.com",
+    "organizationUuid": "5321d771-6831-4f48-b6a1-e5eac6adeaba",
+    "hasExtraUsageEnabled": false,
+    "billingType": "stripe_subscription",
+    "accountCreatedAt": "2026-01-26T06:33:56.664410Z",
+    "subscriptionCreatedAt": "2026-01-26T07:43:31.577905Z",
+    "displayName": "MATHCANVAS"
+  },
+  "s1mAccessCache": {
+    "5321d771-6831-4f48-b6a1-e5eac6adeaba": {
+      "hasAccess": false,
+      "hasAccessNotAsDefault": false,
+      "timestamp": 1770785766871
+    }
+  },
+  "clientDataCache": {
+    "data": {},
+    "timestamp": 1770364866662
+  },
+  "groveConfigCache": {
+    "3a8bc0d0-a766-46ef-8fd0-810ff02584f0": {
+      "grove_enabled": true,
+      "timestamp": 1770759328727
+    }
+  },
+  "penguinModeOrgEnabled": false
+}
